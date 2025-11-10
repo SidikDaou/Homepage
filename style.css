@@ -1,0 +1,139 @@
+*,
+::before,
+::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  
+}
+html, body {
+  height: 100%;
+}
+
+body {
+  background-image: url(ressources/citynight.jpg);
+  font-family: roboto, sans-serif;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position-x: center;
+  display: grid;
+  grid-template-rows: auto 2fr auto;
+  overflow: hidden;
+}
+
+/*header---parts */
+.headpage{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.headpage__nav{
+  display: flex;
+  gap: 20px;
+}
+
+.headpage__nav-link{
+
+  color: white;
+
+  text-decoration: none;
+  border-bottom: 1.5px solid rgb(77, 99, 130);
+}
+
+.headpage__nav-para{
+  font-size: 20px;
+}
+
+/*main---parts */
+
+.mainpage{
+  color: white;
+}
+
+.mainpage__contenaire{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  margin: 50px 50px;
+}
+
+.mainpage__contenaire-title{
+  font-size:50px;
+  text-transform: uppercase;
+}
+.mainpage__contenaire-para{ 
+text-transform: uppercase;
+font-size:30px;
+}
+
+
+
+.mainpage__contenaire-btn{
+  width: 200px;
+  font-size:20px; 
+  text-transform: uppercase;
+
+  padding: 5px;
+  cursor: pointer;
+}
+
+.mainpage__contenaire-link{
+  text-decoration: none;
+  color: black;
+}
+
+.mainpage__contenaire-btn img{
+  width: 30px;
+}
+
+/*footer---parts */
+
+.footer{
+  display: flex;
+  justify-content: center;
+}
+
+.footer__contenaire{
+  width: 50px;
+  height: 50px;
+  border-radius: 100%;
+  background-color: rgba(255, 255, 255, 0.534);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer__contenaire-link{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  width: 40px;
+  height: 40px;
+  border-radius: 100%;
+  background-color: white;
+}
+
+.footer__img{
+  width: 20px;
+  height: 20px;
+}
+
+/* Responsive---parts*/
+
+@media(max-width:628px){
+
+  .mainpage{
+    font-weight: 900;
+  }
+
+  .mainpage__contenaire{
+    margin: 40px 5px;
+  }
+  
+}
